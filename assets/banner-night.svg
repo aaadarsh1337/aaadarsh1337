@@ -89,8 +89,8 @@
 <circle cx="701.1" cy="162.9" r="0.6" fill="#ece8de" opacity="0.51" style="--o:0.51;"/>
 <circle cx="945" cy="158" r="225.6" fill="url(#halo)"/>
 <circle cx="945" cy="158" r="94" fill="#1f2225"/>
-<clipPath id="litnight"><path d="M945.00 64.00A94.00 94.00 0 0 0 945.00 252.00A93.07 94.00 0 0 1 945.00 64.00Z"/></clipPath>
-<path d="M945.00 64.00A94.00 94.00 0 0 0 945.00 252.00A93.07 94.00 0 0 1 945.00 64.00Z" fill="#ece8de"/>
+<clipPath id="litnight"><path d="M945.00 64.00A94.00 94.00 0 0 1 945.00 252.00A93.58 94.00 0 0 0 945.00 64.00Z"/></clipPath>
+<path d="M945.00 64.00A94.00 94.00 0 0 1 945.00 252.00A93.58 94.00 0 0 0 945.00 64.00Z" fill="#ece8de"/>
 <filter id="softnight"><feGaussianBlur stdDeviation="4.7"/></filter>
 <g clip-path="url(#litnight)"><g filter="url(#softnight)" fill="#1f2225" opacity="0.10">
 <ellipse cx="918.7" cy="129.8" rx="28.2" ry="20.7" transform="rotate(20 918.7 129.8)"/>

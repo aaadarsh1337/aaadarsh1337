@@ -10,8 +10,8 @@
 <rect width="1200" height="400" fill="url(#sky)"/>
 <circle cx="945" cy="158" r="225.6" fill="url(#halo)"/>
 <circle cx="945" cy="158" r="94" fill="#d3d9df"/>
-<clipPath id="litdawn"><path d="M945.00 64.00A94.00 94.00 0 0 0 945.00 252.00A93.07 94.00 0 0 1 945.00 64.00Z"/></clipPath>
-<path d="M945.00 64.00A94.00 94.00 0 0 0 945.00 252.00A93.07 94.00 0 0 1 945.00 64.00Z" fill="#fffdf6"/>
+<clipPath id="litdawn"><path d="M945.00 64.00A94.00 94.00 0 0 1 945.00 252.00A93.58 94.00 0 0 0 945.00 64.00Z"/></clipPath>
+<path d="M945.00 64.00A94.00 94.00 0 0 1 945.00 252.00A93.58 94.00 0 0 0 945.00 64.00Z" fill="#fffdf6"/>
 <filter id="softdawn"><feGaussianBlur stdDeviation="4.7"/></filter>
 <g clip-path="url(#litdawn)"><g filter="url(#softdawn)" fill="#d3d9df" opacity="0.10">
 <ellipse cx="918.7" cy="129.8" rx="28.2" ry="20.7" transform="rotate(20 918.7 129.8)"/>

@@ -89,8 +89,8 @@
 <circle cx="701.1" cy="162.9" r="0.6" fill="#ece8de" opacity="0.51" style="--o:0.51;"/>
 <circle cx="945" cy="158" r="225.6" fill="url(#halo)"/>
 <circle cx="945" cy="158" r="94" fill="#1f2225"/>
-<clipPath id="litnight"><path d="M945.00 64.00A94.00 94.00 0 0 1 945.00 252.00A93.17 94.00 0 0 1 945.00 64.00Z"/></clipPath>
-<path d="M945.00 64.00A94.00 94.00 0 0 1 945.00 252.00A93.17 94.00 0 0 1 945.00 64.00Z" fill="#ece8de"/>
+<clipPath id="litnight"><path d="M945.00 64.00A94.00 94.00 0 0 0 945.00 252.00A93.70 94.00 0 0 0 945.00 64.00Z"/></clipPath>
+<path d="M945.00 64.00A94.00 94.00 0 0 0 945.00 252.00A93.70 94.00 0 0 0 945.00 64.00Z" fill="#ece8de"/>
 <filter id="softnight"><feGaussianBlur stdDeviation="4.7"/></filter>
 <g clip-path="url(#litnight)"><g filter="url(#softnight)" fill="#1f2225" opacity="0.10">
 <ellipse cx="918.7" cy="129.8" rx="28.2" ry="20.7" transform="rotate(20 918.7 129.8)"/>
@@ -666,7 +666,7 @@
 <text x="76" y="254" style="font-family:'PMono',ui-monospace,Menlo,monospace;font-size:20px" fill="#b6bec8">Offensive security · Reverse engineering · CTF</text>
 <rect x="76" y="282" width="44" height="1.5" fill="#cf7c71"/>
 <text x="76" y="318" style="font-family:'PMono',ui-monospace,Menlo,monospace;font-size:16.5px" fill="#939eab">aaadarsh1337 · jackthereaper1337 · Hasher2009</text>
-<text x="945" y="288" text-anchor="middle" style="font-family:'PMono',ui-monospace,Menlo,monospace;font-size:15px;letter-spacing:0.5px" fill="#84909c">full tonight · the Cold Moon</text>
+<text x="945" y="288" text-anchor="middle" style="font-family:'PMono',ui-monospace,Menlo,monospace;font-size:15px;letter-spacing:0.5px" fill="#84909c">full tonight · the Wolf Moon</text>
 </g>
 <rect x="0.5" y="0.5" width="1199" height="399" rx="14" fill="none" stroke="#1d232c"/>
 </svg>
